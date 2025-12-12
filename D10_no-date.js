@@ -116,6 +116,18 @@ console.log(deleteOne("parola", true));
   Es.: onlyLetters("I have 4 dogs") => ritorna "I have dogs"
 */
 
+function onlyLetters(string) {
+  let result = "";
+  for (let i = 0; i < string.length; i++) {
+    const number = string[i];
+    if (number < "0" || number > "9") {
+      result = result + number;
+    }
+  }
+  return result;
+}
+console.log(onlyLetters("I have 4 dogs and 1 cat"));
+
 /* ESERCIZIO 6
   Crea una funzione chiamata "isThisAnEmail" che riceve una stringa come parametro e ritorna true se la stringa è un valido indirizzo email.
 */
@@ -164,10 +176,10 @@ console.log(newestMovie());
   Scrivi una funzione chiamata countMovies che ritorna il numero di film contenuti nell'array "movies" fornito.
 */
 
-// const countMovies = function (array) {
-//   return array.lenght;
-// };
-// console.log(countMovies(movies));
+const countMovies = function (array) {
+  return array.lenght;
+};
+console.log(countMovies(movies));
 
 /* ESERCIZIO 14
   Scrivi una funzione chiamata "onlyTheYears" che crea un array con solamente gli anni di uscita dei film contenuti nell'array "movies" fornito.
@@ -215,9 +227,17 @@ console.log(searchByTitle("Avengers: Endgame"));
   Scrivi una funzione per selezionare l'elemento dotato di id "container" all'interno della pagina.
 */
 
+function selezionare() {
+  const container = document.getElementById("container");
+}
+
 /* ESERCIZIO 21
   Scrivi una funzione per selezionare ogni tag <td> all'interno della pagina.
 */
+
+const tag = function () {
+  const td = document.querySelectorAll("td");
+};
 
 /* ESERCIZIO 22
   Scrivi una funzione che, tramite un ciclo, stampa in console il testo contenuto in ogni tag <td> all'interno della pagina.
@@ -230,6 +250,14 @@ console.log(searchByTitle("Avengers: Endgame"));
 /* ESERCIZIO 24
   Scrivi una funzione per aggiungere un nuovo elemento alla lista non ordinata con id "myList".
 */
+
+const addToElement = function () {
+  const list = document.getElementById("myList");
+
+  const newList = document.createElement("li");
+  newList.innerText = "nuovo testo elemento";
+  list.appendChild(newList);
+};
 
 /* ESERCIZIO 25
   Scrivi una funzione per svuotare la lista non ordinata con id "myList".
